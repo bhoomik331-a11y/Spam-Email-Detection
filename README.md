@@ -36,3 +36,10 @@ SMS Spam Collection Dataset from UCI Machine Learning Repository.
 
 ## Conclusion
 This project demonstrates how Machine Learning and NLP can identify spam and normal SMS messages.
+## Model Accuracy
+
+- Multinomial Naive Bayes: 97.22%
+- Linear SVM: 98.12%
+
+Linear SVM achieved higher accuracy than Multinomial Naive Bayes on the test dataset.
+
